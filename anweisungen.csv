@@ -1,0 +1,49 @@
+Zugnummer|Betriebsstelle|Anweisungen
+P 1001|Uwe|"führt 1 Milchwagen am Schluss ""Stockhaus"""
+P 1001|Krumm|Milchkannen einladen
+P 1001|Welzheim|Milchkannen einladen
+P 1001|Auhausen|Milchkannen einladen
+P 1001|Stockhaus|Milchwagen wegstellen für P 1008, umfahren für P1004
+P 1002|Stockhaus|führt 1 Eilgutwagen am Schluss
+P 1002|Auhausen|Eilgut aus- und einladen
+P 1002|Welzheim|Eilgut aus- und einladen
+P 1002|Krumm|Eilgut aus- und einladen
+P 1002|Uwe|Eilgutwagen am Schluss für P 1005 beistellen
+P 1004|Uwe|umfahren für P 1005
+P 1005|Stockhaus|umfahren für P 1008 und Milchwagen am Schluss beistellen
+P 1007|Stockhaus|umfahren für P 1002 und Eilgutwagen am Schluss beistellen
+P 1008|Stockhaus|"führt 1 Milchwagen am Schluss ""Uwe"""
+P 1008|Auhausen|Milchkannen ausladen
+P 1008|Welzheim|Milchkannen ausladen
+P 1008|Uwe|umfahren für P 1001 und Milchwagen am Schluss beistellen
+P 2001|Uwe|führt 1 Eilgutwagen am Schluss
+P 2001|Hütten|Eilgut aus- und einladen
+P 2001|Rottbach|umfahren für P 2101//Eilgutwagen wegstellen für P 2004
+P 2002|Uwe|umfahren für P 2003
+P 2003|Rottbach|umfahren für P 2002
+P 2004|Rottbach|führt 1 Eilgutwagen am Schluss
+P 2004|Hütten|Eilgut aus- und einladen
+P 2004|Uwe|umfahren für P 2001
+P 2101|Hütten|umfahren für P 2102
+P 2102|Rottbach|umfahren für P 2103
+P 2013|Hütten|umfahren für P für P 2104
+P 2104|Rottbach|umfahren für P 2004//1 Eilgutwagen am Schluss beistellen
+WEG 11|Welzheim|für WEG 12
+WEG 12|Heisenberg (WEG)|für WEG 13
+WEG 13|Welzheim|für WEG 14
+WEG 14|Heisenberg (WEG)|für WEG 15
+WEG 15|Welzheim|für WEG 16
+WEG 16|Heisenberg (WEG)|für WEG 17
+WEG 17|Welzheim|für WEG 18
+WEG 18|Heisenberg (WEG)|für WEG 11
+Üg 8541|Rottbach|verkehrt geschoben V<sub>max</sub> 30 km/h
+Üg 8543|Rottbach|verkehrt geschoben V<sub>max</sub> 30 km/h
+Üg 8008|Heisenberg (WEG)|Zugführerschlüssel für Holzverlad vom Fdl Heisenberg (WEG) mitnehmen, verkehrt geschoben V<sub>max</sub> 30 km/h
+Üg 8008|Holzverlad|Bedienung Anschlussgleis mit Schlüsseltechnik gemäss Dienstanweisung
+Üg 8009|Heisenberg (WEG)|Zugführerschlüsse an Fdl Heisenberg (WEG) abgeben
+Üg 8010|Heisenberg (WEG)|Zugführerschlüssel für Holzverlad vom Fdl Heisenberg (WEG) mitnehmen, verkehrt geschoben V<sub>max</sub> 30 km/h
+Üg 8010|Holzverlad|Bedienung Anschlussgleis mit Schlüsseltechnik gemäss Dienstanweisung
+Üg 8011|Heisenberg (WEG)|Zugführerschlüsse an Fdl Heisenberg (WEG) abgeben
+E 151|Stockhaus|umfahren für E 152
+E 152|Krumm|umfahren für E 151
+Ng 6991|Oberheutal / Awanst Liebherr|Zug umfahren
